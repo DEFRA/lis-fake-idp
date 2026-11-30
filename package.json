@@ -35,7 +35,7 @@
   "license": "OGL-UK-3.0",
   "dependencies": {
     "@elastic/ecs-pino-format": "1.5.0",
-    "@hapi/hapi": "21.4.13",
+    "@hapi/hapi": "21.4.14",
     "@hapi/inert": "^7.1.3",
     "@hapi/vision": "7.0.3",
     "convict": "6.2.5",
@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "@defra/lis-infra-eslint-config": "^0.14.2",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "audit-ci": "^7.1.0",
     "autoprefixer": "^10.7.0",
     "eslint": "10.15.0",
@@ -60,7 +60,7 @@
     "sass-embedded": "^1.108.2",
     "stylelint": "^17.14.0",
     "stylelint-config-gds": "^3.0.0",
-    "vite": "^8.3.8",
+    "vite": "^8.4.0",
     "vite-plugin-static-copy": "^4.1.1",
     "vitest": "^5.1.0"
   },
